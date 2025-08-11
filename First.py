@@ -32,7 +32,12 @@
 #Question 3
 
 # import os
+# Specifying the directory path you want to list
 # directory_path = "./Chapter 1"
+# List all files and directories
 # content = os.listdir(directory_path)
+# print each item in the directory
 # for item in content:
 #     print(item)
+
+
