@@ -28,3 +28,11 @@
 # engine = pyttsx3.init()
 # engine.say("I am speaking")
 # engine.runAndWait()
+
+#Question 3
+
+# import os
+# directory_path = "./Chapter 1"
+# content = os.listdir(directory_path)
+# for item in content:
+#     print(item)
